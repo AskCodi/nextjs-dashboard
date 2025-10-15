@@ -165,7 +165,7 @@ export default function VerificationPage() {
               </div>
               <CardTitle className="text-green-900 dark:text-green-100">Verification Successful!</CardTitle>
               <CardDescription>
-                Welcome to our platform. You'll be redirected to your dashboard shortly.
+                Welcome to our platform. You&apos;ll be redirected to your dashboard shortly.
               </CardDescription>
             </CardHeader>
             <CardContent className="text-center">
@@ -311,7 +311,7 @@ export default function VerificationPage() {
             {/* Resend Section */}
             <div className="text-center space-y-2">
               <p className="text-sm text-muted-foreground">
-                Didn't receive the code?
+                Didn&apos;t receive the code?
               </p>
               {canResend ? (
                 <Button 

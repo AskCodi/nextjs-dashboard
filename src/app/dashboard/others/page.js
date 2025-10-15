@@ -198,7 +198,7 @@ export default function OthersPage() {
             <span>Featured: Complete Dashboard Suite</span>
           </CardTitle>
           <CardDescription>
-            Explore all the features we've built for you
+            Explore all the features we&apos;ve built for you
           </CardDescription>
         </CardHeader>
         <CardContent>

@@ -137,7 +137,7 @@ export default function SignInPage() {
               </div>
               <CardTitle>Verify Your Identity</CardTitle>
               <CardDescription>
-                We've sent a verification code to your authenticator app
+                We&apos;ve sent a verification code to your authenticator app
               </CardDescription>
             </CardHeader>
             <CardContent>
@@ -186,7 +186,7 @@ export default function SignInPage() {
                     size="sm"
                     onClick={() => console.log('Resend code')}
                   >
-                    Didn't receive the code? Resend
+                    Didn&apos;t receive the code? Resend
                   </Button>
                 </div>
               </form>
@@ -367,7 +367,7 @@ export default function SignInPage() {
             </form>
 
             <div className="text-center text-sm">
-              <span className="text-muted-foreground">Don't have an account? </span>
+              <span className="text-muted-foreground">Don&apos;t have an account? </span>
               <Link 
                 href="/dashboard/authentication/signup" 
                 className="text-primary hover:underline font-medium"

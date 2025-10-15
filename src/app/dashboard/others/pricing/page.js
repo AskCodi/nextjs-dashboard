@@ -401,7 +401,7 @@ export default function PricingPage() {
                   ))}
                 </div>
                 <p className="text-sm text-muted-foreground mb-4">
-                  "{testimonial.content}"
+                  &apos;{testimonial.content}&rsquo;
                 </p>
                 <div className="flex items-center">
                   <div className="h-10 w-10 rounded-full bg-primary/10 flex items-center justify-center mr-3">

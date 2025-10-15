@@ -141,7 +141,7 @@ export default function Home() {
         {/* Features List */}
         <Card>
           <CardHeader>
-            <CardTitle className="text-2xl text-center">What's Included</CardTitle>
+            <CardTitle className="text-2xl text-center">What &apos;s Included</CardTitle>
           </CardHeader>
           <CardContent>
             <div className="grid md:grid-cols-2 gap-4">

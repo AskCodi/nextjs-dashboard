@@ -432,7 +432,7 @@ export default function SignUpPage() {
                     onCheckedChange={(checked) => handleInputChange('acceptMarketing', checked)}
                   />
                   <Label htmlFor="acceptMarketing" className="text-sm text-muted-foreground">
-                    I'd like to receive marketing emails about product updates and special offers
+                    I&apos;d like to receive marketing emails about product updates and special offers
                   </Label>
                 </div>
               </div>

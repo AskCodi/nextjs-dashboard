@@ -105,7 +105,7 @@ export default function CoursePage({ params }) {
       <div className="flex items-center justify-center h-64">
         <div className="text-center">
           <h2 className="text-2xl font-bold mb-2">Course Not Found</h2>
-          <p className="text-muted-foreground mb-4">The course you're looking for doesn't exist.</p>
+          <p className="text-muted-foreground mb-4">The course you&apos;re looking for doesn&apos;t exist.</p>
           <Link href="/dashboard/account/courses">
             <Button>Back to Courses</Button>
           </Link>
@@ -334,7 +334,7 @@ export default function CoursePage({ params }) {
           {/* What You'll Learn */}
           <Card>
             <CardHeader>
-              <CardTitle>What You'll Learn</CardTitle>
+              <CardTitle>What You&apos;ll Learn</CardTitle>
             </CardHeader>
             <CardContent>
               <ul className="space-y-2">

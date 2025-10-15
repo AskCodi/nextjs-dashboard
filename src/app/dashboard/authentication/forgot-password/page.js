@@ -343,7 +343,7 @@ export default function ForgotPasswordPage() {
                     size="sm"
                     onClick={() => console.log('Resend code')}
                   >
-                    Didn't receive the code? Resend
+                    Didn&apos;t receive the code? Resend
                   </Button>
                 </div>
 
@@ -520,7 +520,7 @@ export default function ForgotPasswordPage() {
                     <Shield className="h-4 w-4 text-primary mt-0.5 flex-shrink-0" />
                     <div className="text-xs text-muted-foreground">
                       <p className="font-medium text-foreground mb-1">Security Tip</p>
-                      <p>For your security, we recommend using a unique password that you don't use elsewhere.</p>
+                      <p>For your security, we recommend using a unique password that you don&apos;t use elsewhere.</p>
                     </div>
                   </div>
                 </div>

@@ -142,8 +142,8 @@ export default function Error404Page() {
               duration={80}
             />
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-              The page you're looking for doesn't exist or has been moved to a new location. 
-              Don't worry, we'll help you find what you need!
+              The page you&apos;re looking for doesn&apos;t exist or has been moved to a new location. 
+              Don&apos;t worry, we&apos;ll help you find what you need!
             </p>
           </div>
 
