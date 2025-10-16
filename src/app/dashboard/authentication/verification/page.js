@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import TypingAnimation from "@/components/magicui/typing-animation";
-import ShimmerButton from "@/components/magicui/shimmer-button";
+import { RainbowButton } from "@/components/ui/rainbow-button"
 import { 
   ArrowLeft,
   Mail,
@@ -289,7 +289,7 @@ export default function VerificationPage() {
               </div>
 
               {/* Submit Button */}
-              <ShimmerButton 
+              <RainbowButton 
                 type="submit" 
                 className="w-full"
                 disabled={isLoading || verificationCode.join('').length !== 6}
@@ -305,7 +305,7 @@ export default function VerificationPage() {
                     Verify Account
                   </>
                 )}
-              </ShimmerButton>
+              </RainbowButton>
             </form>
 
             {/* Resend Section */}

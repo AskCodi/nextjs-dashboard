@@ -2,7 +2,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import TypingAnimation from "@/components/magicui/typing-animation";
-import ShimmerButton from "@/components/magicui/shimmer-button";
+import { RainbowButton } from "@/components/ui/rainbow-button"
 import AnimatedGradientText from "@/components/magicui/animated-gradient-text";
 import { ShoppingCart, Package, TrendingUp, DollarSign, Plus } from "lucide-react";
 
@@ -25,10 +25,10 @@ export default function EcommercePage() {
           <AnimatedGradientText>
             🛍️ Store Analytics
           </AnimatedGradientText>
-          <ShimmerButton>
+          <RainbowButton>
             <Plus className="mr-2 h-4 w-4" />
             Add Product
-          </ShimmerButton>
+          </RainbowButton>
         </div>
       </div>
 

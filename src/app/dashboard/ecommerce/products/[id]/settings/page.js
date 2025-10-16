@@ -10,7 +10,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Switch } from "@/components/ui/switch";
 import { Separator } from "@/components/ui/separator";
 import TypingAnimation from "@/components/magicui/typing-animation";
-import ShimmerButton from "@/components/magicui/shimmer-button";
+import { RainbowButton } from "@/components/ui/rainbow-button"
 import AnimatedGradientText from "@/components/magicui/animated-gradient-text";
 import Link from "next/link";
 import { 
@@ -729,10 +729,10 @@ export default function ProductSettingsPage({ params }) {
                 <Eye className="mr-2 h-4 w-4" />
                 Preview Changes
               </Button>
-              <ShimmerButton onClick={handleSave}>
+              <RainbowButton onClick={handleSave}>
                 <Save className="mr-2 h-4 w-4" />
                 Save Product
-              </ShimmerButton>
+              </RainbowButton>
             </div>
           </div>
         </div>

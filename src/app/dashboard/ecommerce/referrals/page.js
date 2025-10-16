@@ -16,7 +16,7 @@ import {
 } from "@/components/ui/table";
 import { Separator } from "@/components/ui/separator";
 import TypingAnimation from "@/components/magicui/typing-animation";
-import ShimmerButton from "@/components/magicui/shimmer-button";
+import { RainbowButton } from "@/components/ui/rainbow-button"
 import AnimatedGradientText from "@/components/magicui/animated-gradient-text";
 import { 
   Share2,
@@ -251,10 +251,10 @@ export default function ReferralsPage() {
             <Download className="mr-2 h-4 w-4" />
             Export Report
           </Button>
-          <ShimmerButton size="sm">
+          <RainbowButton size="sm">
             <Gift className="mr-2 h-4 w-4" />
             Create Campaign
-          </ShimmerButton>
+          </RainbowButton>
         </div>
       </div>
 

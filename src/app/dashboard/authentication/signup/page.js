@@ -10,7 +10,7 @@ import { Checkbox } from "@/components/ui/checkbox";
 import { Separator } from "@/components/ui/separator";
 import { Progress } from "@/components/ui/progress";
 import TypingAnimation from "@/components/magicui/typing-animation";
-import ShimmerButton from "@/components/magicui/shimmer-button";
+import { RainbowButton } from "@/components/ui/rainbow-button"
 import { 
   ArrowLeft,
   Eye,
@@ -437,7 +437,7 @@ export default function SignUpPage() {
                 </div>
               </div>
 
-              <ShimmerButton 
+              <RainbowButton 
                 type="submit" 
                 className="w-full"
                 disabled={isLoading}
@@ -453,7 +453,7 @@ export default function SignUpPage() {
                     Create Account
                   </>
                 )}
-              </ShimmerButton>
+              </RainbowButton>
             </form>
 
             <div className="text-center text-sm">

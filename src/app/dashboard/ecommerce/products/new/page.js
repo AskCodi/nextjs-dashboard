@@ -10,7 +10,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Switch } from "@/components/ui/switch";
 import { Separator } from "@/components/ui/separator";
 import TypingAnimation from "@/components/magicui/typing-animation";
-import ShimmerButton from "@/components/magicui/shimmer-button";
+import { RainbowButton } from "@/components/ui/rainbow-button"
 import AnimatedGradientText from "@/components/magicui/animated-gradient-text";
 import Link from "next/link";
 import { 
@@ -499,13 +499,13 @@ export default function NewProductPage() {
           {/* Actions */}
           <Card>
             <CardContent className="p-4 space-y-3">
-              <ShimmerButton 
+              <RainbowButton 
                 onClick={() => handleSubmit(false)} 
                 className="w-full"
               >
                 <Save className="mr-2 h-4 w-4" />
                 Create Product
-              </ShimmerButton>
+              </RainbowButton>
               
               <Button 
                 variant="outline" 

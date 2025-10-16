@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Progress } from "@/components/ui/progress";
 import TypingAnimation from "@/components/magicui/typing-animation";
-import ShimmerButton from "@/components/magicui/shimmer-button";
+import { RainbowButton } from "@/components/ui/rainbow-button"
 import AnimatedGradientText from "@/components/magicui/animated-gradient-text";
 import Link from "next/link";
 import { 
@@ -153,10 +153,10 @@ export default function ProductPage({ params }) {
             View Live
           </Button>
           <Link href={`/dashboard/ecommerce/products/${params.id}/settings`}>
-            <ShimmerButton size="sm">
+            <RainbowButton size="sm">
               <Edit className="mr-2 h-4 w-4" />
               Edit Product
-            </ShimmerButton>
+            </RainbowButton>
           </Link>
         </div>
       </div>

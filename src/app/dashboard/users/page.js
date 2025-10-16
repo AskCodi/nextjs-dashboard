@@ -32,7 +32,7 @@ import {
   TableRow,
 } from "@/components/ui/table";
 import TypingAnimation from "@/components/magicui/typing-animation";
-import ShimmerButton from "@/components/magicui/shimmer-button";
+import { RainbowButton } from "@/components/ui/rainbow-button"
 import AnimatedGradientText from "@/components/magicui/animated-gradient-text";
 import Link from "next/link";
 import { 
@@ -304,12 +304,12 @@ export default function UsersPage() {
               Reports
             </Link>
           </Button>
-          <ShimmerButton asChild>
+          <RainbowButton asChild>
             <Link href="/dashboard/users/new">
               <Plus className="mr-2 h-4 w-4" />
               Add User
             </Link>
-          </ShimmerButton>
+          </RainbowButton>
         </div>
       </div>
 
@@ -568,12 +568,12 @@ export default function UsersPage() {
                 }
               </p>
               {searchQuery === "" && selectedDepartment === "All" && selectedRole === "All" && selectedStatus === "All" && (
-                <ShimmerButton asChild>
+                <RainbowButton asChild>
                   <Link href="/dashboard/users/new">
                     <Plus className="mr-2 h-4 w-4" />
                     Add Your First User
                   </Link>
-                </ShimmerButton>
+                </RainbowButton>
               )}
             </div>
           )}

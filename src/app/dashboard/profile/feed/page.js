@@ -10,7 +10,7 @@ import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
 import TypingAnimation from "@/components/magicui/typing-animation";
-import ShimmerButton from "@/components/magicui/shimmer-button";
+import { RainbowButton } from "@/components/ui/rainbow-button"
 import { 
   UserCircle, 
   Settings, 
@@ -306,14 +306,14 @@ export default function ProfileFeedPage() {
                         Feeling
                       </Button>
                     </div>
-                    <ShimmerButton 
+                    <RainbowButton 
                       onClick={handleCreatePost}
                       disabled={!newPost.trim()}
                       size="sm"
                     >
                       <Send className="h-4 w-4 mr-2" />
                       Post
-                    </ShimmerButton>
+                    </RainbowButton>
                   </div>
                 </div>
               </div>

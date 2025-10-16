@@ -4,7 +4,7 @@ import { Badge } from "@/components/ui/badge";
 import { Input } from "@/components/ui/input";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import TypingAnimation from "@/components/magicui/typing-animation";
-import ShimmerButton from "@/components/magicui/shimmer-button";
+import { RainbowButton } from "@/components/ui/rainbow-button"
 import AnimatedGradientText from "@/components/magicui/animated-gradient-text";
 import {
   BarChart3,
@@ -260,10 +260,10 @@ export default function ApplicationsPage() {
                 Manage your team members and their permissions
               </CardDescription>
             </div>
-            <ShimmerButton>
+            <RainbowButton>
               <UserPlus className="mr-2 h-4 w-4" />
               Invite Member
-            </ShimmerButton>
+            </RainbowButton>
           </div>
         </CardHeader>
         <CardContent>

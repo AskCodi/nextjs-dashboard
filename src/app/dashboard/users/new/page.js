@@ -19,7 +19,7 @@ import {
 } from "@/components/ui/select";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import TypingAnimation from "@/components/magicui/typing-animation";
-import ShimmerButton from "@/components/magicui/shimmer-button";
+import { RainbowButton } from "@/components/ui/rainbow-button"
 import AnimatedGradientText from "@/components/magicui/animated-gradient-text";
 import Link from "next/link";
 import { 
@@ -701,7 +701,7 @@ export default function NewUserPage() {
                   <Button variant="outline">
                     Preview
                   </Button>
-                  <ShimmerButton onClick={() => handleSubmit(false)} disabled={isSubmitting}>
+                  <RainbowButton onClick={() => handleSubmit(false)} disabled={isSubmitting}>
                     {isSubmitting ? (
                       <>Creating...</>
                     ) : (
@@ -710,7 +710,7 @@ export default function NewUserPage() {
                         Create User
                       </>
                     )}
-                  </ShimmerButton>
+                  </RainbowButton>
                 </div>
               </div>
             </CardContent>

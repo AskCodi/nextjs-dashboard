@@ -8,7 +8,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Progress } from "@/components/ui/progress";
 import TypingAnimation from "@/components/magicui/typing-animation";
-import ShimmerButton from "@/components/magicui/shimmer-button";
+import { RainbowButton } from "@/components/ui/rainbow-button"
 import { 
   ArrowLeft,
   Mail,
@@ -260,7 +260,7 @@ export default function ForgotPasswordPage() {
                   )}
                 </div>
 
-                <ShimmerButton 
+                <RainbowButton 
                   type="submit" 
                   className="w-full"
                   disabled={isLoading}
@@ -276,7 +276,7 @@ export default function ForgotPasswordPage() {
                       Send Reset Code
                     </>
                   )}
-                </ShimmerButton>
+                </RainbowButton>
 
                 <div className="text-center text-sm">
                   <span className="text-muted-foreground">Remember your password? </span>
@@ -318,7 +318,7 @@ export default function ForgotPasswordPage() {
                   </p>
                 </div>
 
-                <ShimmerButton 
+                <RainbowButton 
                   type="submit" 
                   className="w-full"
                   disabled={isLoading}
@@ -334,7 +334,7 @@ export default function ForgotPasswordPage() {
                       Verify Code
                     </>
                   )}
-                </ShimmerButton>
+                </RainbowButton>
 
                 <div className="text-center">
                   <Button 
@@ -467,7 +467,7 @@ export default function ForgotPasswordPage() {
                   )}
                 </div>
 
-                <ShimmerButton 
+                <RainbowButton 
                   type="submit" 
                   className="w-full"
                   disabled={isLoading}
@@ -483,7 +483,7 @@ export default function ForgotPasswordPage() {
                       Update Password
                     </>
                   )}
-                </ShimmerButton>
+                </RainbowButton>
               </form>
             )}
 
@@ -502,10 +502,10 @@ export default function ForgotPasswordPage() {
 
                 <div className="space-y-3">
                   <Link href="/dashboard/authentication/signin">
-                    <ShimmerButton className="w-full">
+                    <RainbowButton className="w-full">
                       <Lock className="h-4 w-4 mr-2" />
                       Sign In Now
-                    </ShimmerButton>
+                    </RainbowButton>
                   </Link>
                   
                   <Link href="/dashboard">

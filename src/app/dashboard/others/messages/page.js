@@ -9,7 +9,7 @@ import { Badge } from "@/components/ui/badge";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Textarea } from "@/components/ui/textarea";
 import TypingAnimation from "@/components/magicui/typing-animation";
-import ShimmerButton from "@/components/magicui/shimmer-button";
+import { RainbowButton } from "@/components/ui/rainbow-button"
 import { 
   ArrowLeft,
   Send,
@@ -486,14 +486,14 @@ export default function MessagesPage() {
                         </Button>
                       </div>
                     </div>
-                    <ShimmerButton 
+                    <RainbowButton 
                       type="submit" 
                       size="icon" 
                       disabled={!newMessage.trim()}
                       className="h-12 w-12"
                     >
                       <Send className="h-4 w-4" />
-                    </ShimmerButton>
+                    </RainbowButton>
                   </div>
                 </form>
               </div>

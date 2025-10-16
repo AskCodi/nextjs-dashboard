@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
 import TypingAnimation from "@/components/magicui/typing-animation";
-import ShimmerButton from "@/components/magicui/shimmer-button";
+import { RainbowButton } from "@/components/ui/rainbow-button"
 import AnimatedGradientText from "@/components/magicui/animated-gradient-text";
 import { 
   CreditCard, 
@@ -232,10 +232,10 @@ export default function BillingPage() {
                 </div>
               </div>
             ))}
-            <ShimmerButton className="w-full">
+            <RainbowButton className="w-full">
               <CreditCard className="mr-2 h-4 w-4" />
               Add Payment Method
-            </ShimmerButton>
+            </RainbowButton>
           </CardContent>
         </Card>
 

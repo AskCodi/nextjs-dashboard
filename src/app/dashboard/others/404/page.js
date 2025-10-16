@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import TypingAnimation from "@/components/magicui/typing-animation";
 import AnimatedGradientText from "@/components/magicui/animated-gradient-text";
-import ShimmerButton from "@/components/magicui/shimmer-button";
+import { RainbowButton } from "@/components/ui/rainbow-button"
 import { 
   ArrowLeft,
   Search,
@@ -160,10 +160,10 @@ export default function Error404Page() {
                     className="pl-10"
                   />
                 </div>
-                <ShimmerButton type="submit" className="w-full">
+                <RainbowButton type="submit" className="w-full">
                   <Search className="h-4 w-4 mr-2" />
                   Search
-                </ShimmerButton>
+                </RainbowButton>
               </form>
             </CardContent>
           </Card>

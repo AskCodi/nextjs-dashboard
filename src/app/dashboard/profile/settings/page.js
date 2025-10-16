@@ -13,7 +13,7 @@ import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
 import TypingAnimation from "@/components/magicui/typing-animation";
-import ShimmerButton from "@/components/magicui/shimmer-button";
+import { RainbowButton } from "@/components/ui/rainbow-button"
 import { 
   UserCircle, 
   MessageSquare, 
@@ -120,10 +120,10 @@ export default function ProfileSettingsPage() {
               News Feed
             </Button>
           </Link>
-          <ShimmerButton onClick={handleSave} disabled={isLoading}>
+          <RainbowButton onClick={handleSave} disabled={isLoading}>
             <Save className="h-4 w-4 mr-2" />
             {isLoading ? "Saving..." : "Save Changes"}
-          </ShimmerButton>
+          </RainbowButton>
         </div>
       </div>
 

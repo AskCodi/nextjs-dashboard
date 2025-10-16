@@ -1,10 +1,13 @@
+"use client";
+
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import AnimatedGradientText from "@/components/magicui/animated-gradient-text";
-import ShimmerButton from "@/components/magicui/shimmer-button";
+import { RainbowButton } from "@/components/ui/rainbow-button"
 import TypingAnimation from "@/components/magicui/typing-animation";
+import { Github } from "lucide-react";
 
 export default function Home() {
   return (
@@ -16,15 +19,29 @@ export default function Home() {
             text="Next.js + Shadcn UI + Magic UI"
             className="text-4xl md:text-6xl font-bold mb-6"
           />
-          
+
           <AnimatedGradientText className="mb-8">
             ✨ Beautiful components working together
           </AnimatedGradientText>
-          
+
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            This demo showcases the integration of Next.js with Tailwind CSS, Shadcn UI components, 
+            This demo showcases the integration of Next.js with Tailwind CSS, Shadcn UI components,
             and Magic UI animations. Everything is working seamlessly together!
           </p>
+          <div className="mt-8 space-x-4 flex justify-center">
+            <RainbowButton
+              onClick={() => window.location.href = '/dashboard'}
+            >
+              Got to Dashboard
+            </RainbowButton>
+            <Button
+              onClick={() => window.open('https://github.com/AskCodi/nextjs-dashboard', '_blank')}
+              variant="outline"
+            >
+              <Github />
+              Repo
+            </Button>
+          </div>
         </div>
 
         {/* Cards Section */}
@@ -60,15 +77,14 @@ export default function Home() {
               </CardDescription>
             </CardHeader>
             <CardContent className="flex flex-col items-center space-y-4">
-              <ShimmerButton>
-                Shimmer Button
-              </ShimmerButton>
-              <ShimmerButton 
-                background="linear-gradient(135deg, #667eea 0%, #764ba2 100%)"
-                shimmerColor="#ffffff"
+              <RainbowButton>
+                Rainbow Button
+              </RainbowButton>
+              <RainbowButton
+                variant="outline"
               >
-                Custom Shimmer
-              </ShimmerButton>
+                Outline Rainbow
+              </RainbowButton>
             </CardContent>
           </Card>
 
@@ -116,19 +132,19 @@ export default function Home() {
                   </Button>
                 </div>
               </div>
-              
+
               <div className="space-y-4">
                 <h3 className="text-lg font-semibold">Magic UI Buttons</h3>
                 <div className="space-y-3">
-                  <ShimmerButton className="w-full">
+                  <RainbowButton className="w-full">
                     Primary Action
-                  </ShimmerButton>
-                  <ShimmerButton 
-                    background="rgba(75, 85, 99, 1)"
+                  </RainbowButton>
+                  <RainbowButton
+                    variant="outline"
                     className="w-full"
                   >
                     Secondary Action
-                  </ShimmerButton>
+                  </RainbowButton>
                   <AnimatedGradientText className="w-full">
                     Gradient Text Effect
                   </AnimatedGradientText>

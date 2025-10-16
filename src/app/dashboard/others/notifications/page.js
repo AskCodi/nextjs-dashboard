@@ -10,7 +10,7 @@ import { Input } from "@/components/ui/input";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import TypingAnimation from "@/components/magicui/typing-animation";
-import ShimmerButton from "@/components/magicui/shimmer-button";
+import { RainbowButton } from "@/components/ui/rainbow-button"
 import { 
   ArrowLeft,
   Bell,
@@ -524,9 +524,9 @@ export default function NotificationsPage() {
               </div>
 
               <div className="pt-4 border-t">
-                <ShimmerButton>
+                <RainbowButton>
                   Save Notification Settings
-                </ShimmerButton>
+                </RainbowButton>
               </div>
             </CardContent>
           </Card>

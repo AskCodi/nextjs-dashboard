@@ -8,7 +8,7 @@ import { Badge } from "@/components/ui/badge";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Progress } from "@/components/ui/progress";
 import TypingAnimation from "@/components/magicui/typing-animation";
-import ShimmerButton from "@/components/magicui/shimmer-button";
+import { RainbowButton } from "@/components/ui/rainbow-button"
 import { 
   UserCircle, 
   Settings, 
@@ -174,10 +174,10 @@ export default function ProfileOverviewPage() {
             </Button>
           </Link>
           <Link href="/dashboard/profile/feed">
-            <ShimmerButton>
+            <RainbowButton>
               <MessageSquare className="h-4 w-4 mr-2" />
               News Feed
-            </ShimmerButton>
+            </RainbowButton>
           </Link>
         </div>
       </div>

@@ -14,7 +14,7 @@ import {
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Separator } from "@/components/ui/separator";
 import TypingAnimation from "@/components/magicui/typing-animation";
-import ShimmerButton from "@/components/magicui/shimmer-button";
+import { RainbowButton } from "@/components/ui/rainbow-button"
 import AnimatedGradientText from "@/components/magicui/animated-gradient-text";
 import Link from "next/link";
 import {
@@ -190,10 +190,10 @@ export default function UserReportsPage() {
             <Download className="mr-2 h-4 w-4" />
             Export
           </Button>
-          <ShimmerButton size="sm">
+          <RainbowButton size="sm">
             <RefreshCw className="mr-2 h-4 w-4" />
             Refresh Data
-          </ShimmerButton>
+          </RainbowButton>
         </div>
       </div>
 

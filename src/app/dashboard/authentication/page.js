@@ -10,7 +10,7 @@ import { Progress } from "@/components/ui/progress";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import TypingAnimation from "@/components/magicui/typing-animation";
 import AnimatedGradientText from "@/components/magicui/animated-gradient-text";
-import ShimmerButton from "@/components/magicui/shimmer-button";
+import { RainbowButton } from "@/components/ui/rainbow-button"
 import { 
   Lock,
   Shield,
@@ -115,10 +115,10 @@ export default function AuthenticationPage() {
             </Button>
           </Link>
           <Link href="/dashboard/authentication/signup">
-            <ShimmerButton size="sm">
+            <RainbowButton size="sm">
               <UserPlus className="h-4 w-4 mr-1" />
               Sign Up Demo
-            </ShimmerButton>
+            </RainbowButton>
           </Link>
         </div>
       </div>

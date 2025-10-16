@@ -3,7 +3,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import TypingAnimation from "@/components/magicui/typing-animation";
-import ShimmerButton from "@/components/magicui/shimmer-button";
+import { RainbowButton } from "@/components/ui/rainbow-button"
 import { Grid3X3, Columns3, Table, Calendar, ArrowRight, Zap, Users, BarChart3 } from "lucide-react";
 
 const applications = [
@@ -152,12 +152,12 @@ export default function ApplicationsPage() {
                     </div>
                     
                     <Link href={app.href}>
-                      <ShimmerButton className="w-full group">
+                      <RainbowButton className="w-full group">
                         <span className="flex items-center justify-center space-x-2">
                           <span>Open Application</span>
                           <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                         </span>
-                      </ShimmerButton>
+                      </RainbowButton>
                     </Link>
                   </div>
                 </CardContent>

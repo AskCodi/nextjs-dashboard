@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Input } from "@/components/ui/input";
 import TypingAnimation from "@/components/magicui/typing-animation";
-import ShimmerButton from "@/components/magicui/shimmer-button";
+import { RainbowButton } from "@/components/ui/rainbow-button"
 import AnimatedGradientText from "@/components/magicui/animated-gradient-text";
 import Link from "next/link";
 import { 
@@ -193,10 +193,10 @@ export default function ProductsPage() {
             📦 {totalProducts} Products
           </AnimatedGradientText>
           <Link href="/dashboard/ecommerce/products/new">
-            <ShimmerButton>
+            <RainbowButton>
               <Plus className="mr-2 h-4 w-4" />
               Add Product
-            </ShimmerButton>
+            </RainbowButton>
           </Link>
         </div>
       </div>
@@ -433,10 +433,10 @@ export default function ProductsPage() {
             </p>
             {!searchQuery && selectedCategory === "All" && selectedStatus === "All" && (
               <Link href="/dashboard/ecommerce/products/new">
-                <ShimmerButton>
+                <RainbowButton>
                   <Plus className="mr-2 h-4 w-4" />
                   Add Your First Product
-                </ShimmerButton>
+                </RainbowButton>
               </Link>
             )}
           </CardContent>

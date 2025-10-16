@@ -9,7 +9,7 @@ import { Switch } from "@/components/ui/switch";
 import { Progress } from "@/components/ui/progress";
 import TypingAnimation from "@/components/magicui/typing-animation";
 import AnimatedGradientText from "@/components/magicui/animated-gradient-text";
-import ShimmerButton from "@/components/magicui/shimmer-button";
+import { RainbowButton } from "@/components/ui/rainbow-button"
 import { 
   ArrowLeft,
   Check,
@@ -320,9 +320,9 @@ export default function PricingPage() {
               
               <div className="pt-6">
                 {plan.id === "pro" ? (
-                  <ShimmerButton className="w-full">
+                  <RainbowButton className="w-full">
                     {plan.cta}
-                  </ShimmerButton>
+                  </RainbowButton>
                 ) : (
                   <Button 
                     className="w-full" 
@@ -462,9 +462,9 @@ export default function PricingPage() {
           Join thousands of teams already using our platform. Start your free trial today and see the difference.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
-          <ShimmerButton size="lg">
+          <RainbowButton size="lg">
             Start Free Trial
-          </ShimmerButton>
+          </RainbowButton>
           <Button variant="outline" size="lg">
             <MessageCircle className="h-4 w-4 mr-2" />
             Talk to Sales

@@ -4,7 +4,7 @@ import { Badge } from "@/components/ui/badge";
 import { Progress } from "@/components/ui/progress";
 import { Separator } from "@/components/ui/separator";
 import TypingAnimation from "@/components/magicui/typing-animation";
-import ShimmerButton from "@/components/magicui/shimmer-button";
+import { RainbowButton } from "@/components/ui/rainbow-button"
 import AnimatedGradientText from "@/components/magicui/animated-gradient-text";
 import Link from "next/link";
 import { 
@@ -201,10 +201,10 @@ export default function CoursePage({ params }) {
               <div className="p-6 space-y-4">
                 {course.enrolled ? (
                   <div className="space-y-3">
-                    <ShimmerButton className="w-full">
+                    <RainbowButton className="w-full">
                       <Play className="mr-2 h-4 w-4" />
                       Continue Learning
-                    </ShimmerButton>
+                    </RainbowButton>
                     {course.completed && (
                       <Button variant="outline" className="w-full">
                         <Award className="mr-2 h-4 w-4" />
@@ -213,9 +213,9 @@ export default function CoursePage({ params }) {
                     )}
                   </div>
                 ) : (
-                  <ShimmerButton className="w-full">
+                  <RainbowButton className="w-full">
                     Enroll Now
-                  </ShimmerButton>
+                  </RainbowButton>
                 )}
                 
                 <div className="flex space-x-2">

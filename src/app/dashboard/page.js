@@ -2,7 +2,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import AnimatedGradientText from "@/components/magicui/animated-gradient-text";
-import ShimmerButton from "@/components/magicui/shimmer-button";
+import { RainbowButton } from "@/components/ui/rainbow-button"
 import TypingAnimation from "@/components/magicui/typing-animation";
 import {
   Activity,
@@ -94,10 +94,10 @@ export default function DashboardPage() {
           <AnimatedGradientText>
             ✨ Welcome back!
           </AnimatedGradientText>
-          <ShimmerButton>
+          <RainbowButton>
             <Calendar className="mr-2 h-4 w-4" />
             Download Report
-          </ShimmerButton>
+          </RainbowButton>
         </div>
       </div>
 

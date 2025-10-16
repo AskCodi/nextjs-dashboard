@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Input } from "@/components/ui/input";
 import TypingAnimation from "@/components/magicui/typing-animation";
-import ShimmerButton from "@/components/magicui/shimmer-button";
+import { RainbowButton } from "@/components/ui/rainbow-button"
 import AnimatedGradientText from "@/components/magicui/animated-gradient-text";
 import {
   FileText,
@@ -122,10 +122,10 @@ export default function InvoicesPage() {
           <AnimatedGradientText>
             💰 Total: ${calculateTotal()}
           </AnimatedGradientText>
-          <ShimmerButton>
+          <RainbowButton>
             <Download className="mr-2 h-4 w-4" />
             Download All
-          </ShimmerButton>
+          </RainbowButton>
         </div>
       </div>
 

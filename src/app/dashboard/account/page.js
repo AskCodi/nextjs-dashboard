@@ -4,7 +4,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Separator } from "@/components/ui/separator";
 import TypingAnimation from "@/components/magicui/typing-animation";
-import ShimmerButton from "@/components/magicui/shimmer-button";
+import { RainbowButton } from "@/components/ui/rainbow-button"
 import { User, CreditCard, Shield, Settings } from "lucide-react";
 
 export default function AccountPage() {
@@ -74,9 +74,9 @@ export default function AccountPage() {
               <Label htmlFor="confirm-password">Confirm Password</Label>
               <Input id="confirm-password" type="password" />
             </div>
-            <ShimmerButton className="w-full">
+            <RainbowButton className="w-full">
               Update Password
-            </ShimmerButton>
+            </RainbowButton>
           </CardContent>
         </Card>
 

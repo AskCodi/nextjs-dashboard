@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import TypingAnimation from "@/components/magicui/typing-animation";
 import AnimatedGradientText from "@/components/magicui/animated-gradient-text";
-import ShimmerButton from "@/components/magicui/shimmer-button";
+import { RainbowButton } from "@/components/ui/rainbow-button"
 import { 
   MoreHorizontal,
   Bell,
@@ -179,10 +179,10 @@ export default function OthersPage() {
               
               <div className="pt-4">
                 <Link href={feature.href}>
-                  <ShimmerButton className="w-full">
+                  <RainbowButton className="w-full">
                     Explore {feature.title}
                     <ArrowRight className="h-4 w-4 ml-2" />
-                  </ShimmerButton>
+                  </RainbowButton>
                 </Link>
               </div>
             </CardContent>

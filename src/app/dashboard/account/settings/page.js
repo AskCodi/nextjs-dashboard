@@ -5,7 +5,7 @@ import { Label } from "@/components/ui/label";
 import { Separator } from "@/components/ui/separator";
 import { Switch } from "@/components/ui/switch";
 import TypingAnimation from "@/components/magicui/typing-animation";
-import ShimmerButton from "@/components/magicui/shimmer-button";
+import { RainbowButton } from "@/components/ui/rainbow-button"
 import AnimatedGradientText from "@/components/magicui/animated-gradient-text";
 import { 
   Settings, 
@@ -306,9 +306,9 @@ export default function SettingsPage() {
         </AnimatedGradientText>
         <div className="flex space-x-2">
           <Button variant="outline">Reset to Defaults</Button>
-          <ShimmerButton>
+          <RainbowButton>
             Save Changes
-          </ShimmerButton>
+          </RainbowButton>
         </div>
       </div>
     </div>
